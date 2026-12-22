@@ -120,7 +120,7 @@ Vendors bill by different units, so compare the same headcount and the same modu
 | AndonPulse | Member whose activity is tracked; viewers unlimited | €20 per member per month, annual | Free up to 10 members; 14-day trial |
 | Swarmia | Developer | €42 per developer per month, annual | Free up to 9 developers |
 | Waydev | Quote by team size and scope | Custom quote, annual | Trial on request |
-| Jellyfish | Package | Quote | Not listed |
+| Jellyfish | Seats and modules | Quote | Not listed |
 | LinearB | User | \$29 per user per month, annual | Essentials trial |
 | Hivel | Contributor | \$20 per contributor per month, annual | Free viewers |
 | Nave | Board | Quote per board | 14-day trial |
